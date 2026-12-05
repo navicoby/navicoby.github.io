@@ -1,6 +1,6 @@
 {{- $ctx := .context -}}
 {{- $section := .section -}}
-{{- $items := index $ctx.Site.Data.home $section -}}
+{{- $items := index hugo.Data.home $section -}}
 {{- range $items -}}
   {{- if .dynamic -}}
     {{- $pages := where $ctx.Site.RegularPages "Params.home_section" $section -}}
