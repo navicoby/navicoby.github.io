@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-06T01:30:03Z",
- "count": 1751,
+ "generated": "2026-12-07T01:30:05Z",
+ "count": 1760,
  "topics": {
-  "world-models": 895,
-  "spatial-ai": 402,
+  "world-models": 901,
+  "spatial-ai": 404,
+  "landscape-bim": 13,
   "clonal-plant-modeling": 129,
   "functional-structural-plant": 53,
   "agent-based-ecology": 36,
   "plant-digital-twin": 73,
   "plant-3d-reconstruction": 98,
-  "construction-bim": 53,
-  "landscape-bim": 12
+  "construction-bim": 53
  },
  "sources": [
   "OpenAlex",
@@ -18,6 +18,203 @@
  ],
  "note": "초록까지만 수록. 원문은 각 논문의 출판사 링크로.",
  "papers": [
+  {
+   "id": "arxiv:2612.05638",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.05638v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.05638v1",
+   "oa": true,
+   "title": "One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit",
+   "published": "2026-12-03",
+   "authors": [
+    "Haoxuan Jia",
+    "Yang Liu",
+    "Yingguang Yang",
+    "Feiyu Han",
+    "Shang Luo",
+    "Kefu Xu",
+    "Congjing Ran",
+    "Bin Chong"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-07",
+   "tldr": "이 논문은 생성, 언어 질의, 행동 정책 등 세 가지 다른 인터페이스가 공유된 잠재적 메모리를 일관되게 읽고 쓸 수 있도록 정렬하는 표현인 BindGram을 제안합니다. 이를 통해 백본을 고정시킨 상태에서도 메모리 접근의 일관성을 확보했으며, 제어된 합성 도메인에서 쓰기 측을 제약했을 때 인터페이스 간 일관성이 무작위에서 0.94까지 향상되는 것을 입증했습니다."
+  },
+  {
+   "id": "arxiv:2612.05524",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.05524v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.05524v1",
+   "oa": true,
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "published": "2026-12-03",
+   "authors": [
+    "Yuchao Gu",
+    "Guian Fang",
+    "Yiren Song",
+    "Junyi Wu",
+    "Lan Chen",
+    "Jingyu Xin",
+    "Yuxin Jiang",
+    "Guanqi Zhan",
+    "Liming Lu",
+    "Junyu Chen",
+    "Wenhang Ge",
+    "Qi Mao"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-07",
+   "tldr": "AnyFlow 2.0은 분포적 궤적 회귀(DTR)를 통해 단일 단계 확산 증류 프레임워크를 제시하며, 궤적과 분포 감독을 결합하여 학생 상태의 궤적을 연속적으로 매개변수화하고 동시에 감독함으로써 기존 방법의 다양성 손실 문제를 해결했다. 이 방식은 학생과 교사 상태 분포 간의 격차를 줄여 더 정확한 교사 속도 피드백을 가능하게 하며, 순수 궤적 또는 분포 기반 방법보다 더 안정적인 생성 결과를 보였다."
+  },
+  {
+   "id": "arxiv:2612.05396",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.05396v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.05396v1",
+   "oa": true,
+   "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+   "published": "2026-12-03",
+   "authors": [
+    "Kaining Ying",
+    "Hengrui Hu",
+    "Siyu Ren",
+    "Fengjiao Chen",
+    "Xuezhi Cao",
+    "Henghui Ding"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-07",
+   "tldr": "기존의 짧은 세션 평가를 보완하기 위해 1분에서 1시간에 이르는 긴 상호작용을 평가하는 WBench-Long 벤치마크를 도입했습니다. 평가 결과, 모델들은 장시간 상호작용 시 생성 한계에 도달하거나 회전 오류가 증가하는 등, 지속적인 제어 및 공간 기억 유지에 실패하는 다양한 오류 양상을 보였습니다."
+  },
+  {
+   "id": "arxiv:2612.05357",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.05357v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.05357v1",
+   "oa": true,
+   "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting",
+   "published": "2026-12-03",
+   "authors": [
+    "Sayan Dhan",
+    "Aryan Bhambu",
+    "Selvaraju Natarajan"
+   ],
+   "cat": "cs.LG",
+   "topic": "world-models",
+   "added": "2026-12-07",
+   "tldr": "본 연구는 금융 변동성 예측을 위해 평균 회귀 특성을 갖는 신경 제어 확률 미분 방정식(ReC-SDE)을 제안하며, 이는 관측된 변동에 직접 반응하면서도 잠재 상태의 과도한 성장을 억제하도록 설계되었다. 또한, 분산 증강 확산 메커니즘을 도입한 이종분산 확장 모델(HReC-SDE)은 확률적 변동의 전체 크기와 좌표별 변동을 분리하여 예측 성능을 향상시켰으며, 평가에서 최저의 평균 제곱 오차를 달성했다."
+  },
+  {
+   "id": "arxiv:2612.05318",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.05318v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.05318v1",
+   "oa": true,
+   "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
+   "published": "2026-12-03",
+   "authors": [
+    "Han Yu",
+    "Yubiao Ma"
+   ],
+   "cat": "cs.RO",
+   "topic": "world-models",
+   "added": "2026-12-07",
+   "tldr": "이 논문은 모델 기반 제어에서 발생하는 세 가지 유형의 기울기 왜곡(길이 제한, 종단값 제약 부족, 모델 오류)을 동시에 해결하기 위해 통합된 기울기 충실도 알고리즘을 제안한다. 이 방법은 수정된 역전파, 실측 궤적 기반의 평가자, 그리고 오류 인식 우선순위 롤아웃을 결합하여, 기존 방법 대비 GPU 사용 시간을 줄이고 최종 운동학적 오류를 23~34% 감소시키며, 숙련된 제어 정확도를 향상시키는 성과를 보였다."
+  },
+  {
+   "id": "arxiv:2612.05262",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.05262v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.05262v1",
+   "oa": true,
+   "title": "HieraJEPA: Hierarchical Joint-Embedding Predictive Architecture for Domain-Adaptive Object Detection",
+   "published": "2026-12-03",
+   "authors": [
+    "Shuchen Du",
+    "Vlad Hosu",
+    "Jiacheng Li",
+    "Beril Besbinar",
+    "Feiran Li",
+    "Daisuke Iso"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-07",
+   "tldr": "HieraJEPA는 도메인 적응형 객체 탐지(DAOD)를 위해 계층적 마스크된 잠재 예측 방식을 도입하여, 백본의 네 단계에서 마스크된 타겟 시점으로부터 교사(teacher) 표현을 추정하고 이를 통해 탐지 일관성을 감독합니다. 이 방법은 기존 방식 대비 향상된 성능을 보였으며, 최종 단계 예측 대비 0.5~1.2%p 더 높은 mAP를 달성했습니다."
+  },
+  {
+   "id": "arxiv:2612.01396",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01396v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01396v1",
+   "oa": true,
+   "title": "Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning",
+   "published": "2026-12-01",
+   "authors": [
+    "Zhenyu Li",
+    "Shuhan Dong",
+    "Ruotong Xu",
+    "Jinwei Qiao"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-07",
+   "tldr": "이 논문은 시각적 위치 인식(VPR)의 한계를 극복하기 위해 '인식론적으로 제어된 시간-공간적 시각 기억'을 제안한다. 연구진은 기존 VPR 방법론에서 발생하는 유사성 역설, 지각적 위상화 오염, 기하학과 의미의 분리 등 세 가지 문제를 분석했으며, 이를 해결하기 위해 물리적 위치 고정으로부터 의도 기반의 각도 및 시간적 탐색을 분리하고, 유사도 스케일에 독립적인 충돌 해결 게이트를 도입하여 신뢰할 수 없는 검색 결과를 억제하는 메커니즘을 개발했다."
+  },
+  {
+   "id": "arxiv:2612.01307",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01307v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01307v1",
+   "oa": true,
+   "title": "Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure",
+   "published": "2026-12-01",
+   "authors": [
+    "Thomas Vreys",
+    "Anton Lambrecht",
+    "Adelina Giurea",
+    "Jono Vanhie-Van Gerwen",
+    "Jeroen Hoebeke",
+    "Eli De Poorter"
+   ],
+   "cat": "cs.RO",
+   "topic": "spatial-ai",
+   "added": "2026-12-07",
+   "tldr": "이 논문은 기존의 앵커리스 UWB 레이더 SLAM 시스템의 한계를 극복하기 위해 상용 트랜시버를 사용하여 구현된 시스템을 제시합니다. 각 수신기가 반사체의 거리와 도착 각도(AoA)를 측정하여 확률적 점유 맵을 생성하며, 루프 클로저를 통해 추정 오차를 크게 줄여 노이즈가 높은 환경에서도 평균 궤적 오차(ATE)를 1.562m에서 0.138m로 감소시켰습니다."
+  },
+  {
+   "id": "oa:10.3390/land15060920",
+   "source": "OpenAlex",
+   "venue": "Land",
+   "url": "https://doi.org/10.3390/land15060920",
+   "doi": "10.3390/land15060920",
+   "pdf_url": "https://www.mdpi.com/2073-445X/15/6/920/pdf",
+   "oa": true,
+   "title": "Integrated Urban Climate Resilience and Sustainability Assessment System for Urban Regeneration and Building Renovation",
+   "published": "2026-05-27",
+   "authors": [
+    "Jeongmin Kim",
+    "Birte Meller",
+    "Junhee Woo",
+    "Amarpreet Singh Arora",
+    "Thorsten Schuetze"
+   ],
+   "cat": "article",
+   "topic": "landscape-bim",
+   "added": "2026-12-07",
+   "tldr": "이 연구는 기후 변화에 취약한 도시의 회복탄력성과 지속가능성을 평가하기 위해 GIS, BIM, CIM, 미기후 시뮬레이션, LCA, 원격 탐사 등 다양한 기술을 통합한 모듈형 평가 및 계획 프레임워크를 제시합니다. 이 프레임워크는 건물 단위부터 도시 단위까지 다양한 공간 규모에서 기후 취약성을 평가하고, 에너지 효율 및 환경 개선을 동시에 달성하는 다기능적 개입 전략을 수립하는 데 활용됩니다."
+  },
   {
    "id": "arxiv:2612.06101",
    "source": "arXiv",
