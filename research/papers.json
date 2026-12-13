@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12T01:30:02Z",
- "count": 1839,
+ "generated": "2026-12-13T01:30:02Z",
+ "count": 1851,
  "topics": {
-  "world-models": 931,
+  "world-models": 937,
+  "spatial-ai": 440,
   "plant-digital-twin": 79,
   "construction-bim": 58,
-  "spatial-ai": 434,
   "clonal-plant-modeling": 133,
   "plant-3d-reconstruction": 101,
   "agent-based-ecology": 37,
@@ -18,6 +18,255 @@
  ],
  "note": "초록까지만 수록. 원문은 각 논문의 출판사 링크로.",
  "papers": [
+  {
+   "id": "arxiv:2612.17071",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.17071v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.17071v1",
+   "oa": true,
+   "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+   "published": "2026-12-10",
+   "authors": [
+    "Tianyi Yang",
+    "Chenjin Wang",
+    "Zexuan Wen",
+    "Tiangang Luo",
+    "Tianle Chen",
+    "Zihan Zhou",
+    "Jun Gao",
+    "Wenzheng Chen"
+   ],
+   "cat": "cs.RO",
+   "topic": "world-models",
+   "added": "2026-12-13",
+   "tldr": "DriveVerse는 에이전트 기반의 주행 월드 모델로, 안전에 중요한 시나리오를 자율적으로 구성하고 주행 정책과 폐쇄 루프 상호작용을 지원합니다. 이 모델은 VLM 기반 하위 에이전트와 실행 계층을 통합하여 시나리오를 생성하고, 90개의 Waymo 기반 복합 교통 충돌 시나리오를 포함하는 벤치마크를 구축했으며, 720회의 폐쇄 루프 테스트에서 여덟 가지 주행 정책 구성이 낮은 성공률을 보여 능력 격차를 드러냈습니다."
+  },
+  {
+   "id": "arxiv:2612.16990",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.16990v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16990v1",
+   "oa": true,
+   "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+   "published": "2026-12-10",
+   "authors": [
+    "Jiaxing Yu",
+    "Dongyang Ren",
+    "Yishuo Xu",
+    "Xiaoyu Zhan",
+    "Dongjie Fu",
+    "Xiaohong Zhang",
+    "Yuanqi Li",
+    "Jie Guo",
+    "Yanwen Guo"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-13",
+   "tldr": "PersistentMem은 장기 영상 세계 모델을 위해 지속적인 3D 메모리 메커니즘을 제안한다. 이 방법은 기하학적 정렬을 통해 지속적인 RGB-D 메모리를 유지하고 3D 형상을 구성하여 후속 영상 생성을 가능하게 하며, 기존 방법들보다 연장된 시퀀스에서 더 안정적인 공간 일관성을 유지함을 입증했다."
+  },
+  {
+   "id": "arxiv:2612.16972",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.16972v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16972v1",
+   "oa": true,
+   "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+   "published": "2026-12-10",
+   "authors": [
+    "Jiayi Zhou",
+    "Zuntao Liu",
+    "Xiuying Wang",
+    "Sifeng Shang",
+    "Chenyu Lin",
+    "Kaiyang Zhou"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-13",
+   "tldr": "본 연구는 기존의 행동 예측 모델(WAM)이 단일 미래 샘플에 의존하는 한계를 극복하기 위해, 여러 잠재적 미래를 주변화(marginalize)하여 행동 예측을 수행하는 잠재적 WAM인 MIRAI를 제안했다. MIRAI는 레이블 없이 비지도 학습을 통해 사전 훈련되었으며, 테스트 시 최소 베이즈 위험 디코딩 방식을 사용하여 주변 잠재 행동 분포를 추정함으로써 LIBERO에서 기존 방법들을 능가하는 높은 성공률을 달성했다."
+  },
+  {
+   "id": "arxiv:2612.16795",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.16795v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16795v1",
+   "oa": true,
+   "title": "QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities",
+   "published": "2026-12-10",
+   "authors": [
+    "Mohan Reddy"
+   ],
+   "cat": "cs.LG",
+   "topic": "world-models",
+   "added": "2026-12-13",
+   "tldr": "본 연구는 시장의 네 가지 사분면을 예측하는 QuadGlyph-JEPA 모델을 사용하여, 컨텍스트-타겟 정렬(context-target alignment)이 주식 시장에서 예측력을 추가로 제공하는지 검증했다. 다양한 사전 학습 신호(예: 자체 타겟, 무작위 타겟 등)를 적용한 여러 투자 전략 중, 정렬된 JEPA는 다른 조건들보다 성과가 낮았으며, 학습된 예측기는 고정된 평균 타겟을 사용하는 모델을 능가하지 못했다."
+  },
+  {
+   "id": "arxiv:2612.16738",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.16738v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16738v1",
+   "oa": true,
+   "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
+   "published": "2026-12-10",
+   "authors": [
+    "Dongquan Zheng",
+    "Haowen Shi",
+    "Tengfei Shao"
+   ],
+   "cat": "cs.AI",
+   "topic": "world-models",
+   "added": "2026-12-13",
+   "tldr": "시각적 월드 모델 플래너가 장애물을 통과하지 못하는 경로를 장애물을 통과하는 경로보다 높은 순위로 평가하는 문제를 해결하기 위해 기하학 기반 플래너를 제안했다. 이 플래너는 고정된 모델 예측의 위치 민감 영역에서 직접적인 움직임을 평가하고, 보이는 개방부를 이용하여 우회 경로를 유도하며, 이를 통해 목표 도달 성공률을 61.1%에서 100.0%로 향상시키고 평균 환경 이동 단계를 줄이는 성과를 보였다."
+  },
+  {
+   "id": "arxiv:2612.16728",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.16728v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16728v1",
+   "oa": true,
+   "title": "Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction",
+   "published": "2026-12-10",
+   "authors": [
+    "Adarsh Kappiyath",
+    "Xiatian Zhu",
+    "Lu Yin"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-13",
+   "tldr": "본 연구는 표현 학습 시 특정 특징의 억제 문제를 해결하기 위해, 재현 학습에 보조적인 분류 목표를 추가하는 통합 자기 지도 프레임워크를 제시합니다. 비디오에서는 시간적 판별(TD)을 사용하여 프레임 간의 시간적 관계를 학습하고, 이미지에서는 오류 보정(CARE)을 통해 정렬 오류의 난이도를 예측하여 모델이 중요한 특징을 유지하도록 유도합니다. 이러한 방법들을 적용한 결과, 로봇 상태 디코딩 성능(NMSE)이 향상되었으며, 특정 작업에서 그리퍼 상태 예측 정확도가 크게 개선되었습니다."
+  },
+  {
+   "id": "arxiv:2612.16572",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.16572v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16572v1",
+   "oa": true,
+   "title": "Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration",
+   "published": "2026-12-10",
+   "authors": [
+    "Chao Hu",
+    "Guanlin Wu",
+    "Yueling Che",
+    "Jie Xu"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-13",
+   "tldr": "실제 포인트 클라우드의 손상(degradation)이 3D 공간 추론에 미치는 영향을 분석하기 위해 손상 벤치마크(SQA3D-C)를 도입했다. 또한, 기존 모델을 재학습 없이 시각 토큰을 복구하는 어댑터(GeoAnchor)를 제안했으며, 이를 통해 모델의 성능을 유지하면서 시각 토큰 손실의 상당 부분을 복구하는 데 성공했다."
+  },
+  {
+   "id": "arxiv:2612.16466",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.16466v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16466v1",
+   "oa": true,
+   "title": "OmniSG: Omni-modal Scene Graph Parser",
+   "published": "2026-12-10",
+   "authors": [
+    "Yue Zhang",
+    "Yixin Yan",
+    "Shengqiong Wu"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-13",
+   "tldr": "OmniSG는 훈련 없이 이미지, 비디오, 3D 장면 등 다양한 모달리티에서 그라운디드하고 오픈 보캐뷸러리(open-vocabulary) 장면 그래프를 생성하는 파싱기이다. 이 방법은 VLM이 객체를 발견하고, 세그멘테이션 모델이 인스턴스를 그라운드하며, VLM이 쌍으로 관계를 평가하는 노드 기반 파싱 방식을 사용하여, 기존 방식 대비 트리플 생성 정확도를 크게 향상시켰다."
+  },
+  {
+   "id": "arxiv:2612.16394",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.16394v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16394v1",
+   "oa": true,
+   "title": "PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding",
+   "published": "2026-12-10",
+   "authors": [
+    "Hanyoung An",
+    "Sungwoo Park",
+    "Suhyeon Lee",
+    "Hongje Seong"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-13",
+   "tldr": "PaDO는 3D 범노급(panoptic) 이해를 위해 밀집된 장면 이해(occupancy)와 희소한 객체 탐지(detection)를 직접적으로 결합하도록 제안했다. 이 방법은 쿼리 수준의 상호작용과 학습 가능한 토큰을 통해 두 예측의 컨텍스트를 통합하며, 추가적인 정렬 손실을 적용하여 객체 신호를 밀집된 점유 표현에 일관되게 반영했다. 그 결과, PaDO는 기존 방법 대비 성능을 향상시키며 최고 기록을 능가하는 결과를 달성했다."
+  },
+  {
+   "id": "arxiv:2612.16032",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.16032v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.16032v1",
+   "oa": true,
+   "title": "CultureSim: Diverse Cultural Visual Generation via Perspective Simulation",
+   "published": "2026-12-10",
+   "authors": [
+    "Tianci Wu",
+    "Xiaolin Chen",
+    "Jinxin Guo",
+    "Han Liu",
+    "Yinwei Wei",
+    "Huaiwen Zhang",
+    "Mong-Li Lee",
+    "Wynne Hsu"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-13",
+   "tldr": "CultureSim은 다양한 문화적 시각화 생성을 위해 제안된 다중 에이전트 문화 시뮬레이션 프레임워크이다. 1,211개의 페르소나 데이터셋을 활용하여 에이전트들이 활동을 독립적으로 기술하고 상호 검토함으로써 다양한 문화적 장면을 식별하고 최적화된 설명을 추출하며, 이를 이미지 및 비디오 생성 프롬프트로 변환하여 기존 방법보다 높은 문화적 충실도와 생성 다양성에서 우수한 성능을 입증했다."
+  },
+  {
+   "id": "arxiv:2612.14392",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.14392v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.14392v1",
+   "oa": true,
+   "title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM",
+   "published": "2026-12-09",
+   "authors": [
+    "Chungjae Choe",
+    "Jungho Lee",
+    "Seokjun Lee",
+    "NakMyoung Sung",
+    "Changick Kim"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-13",
+   "tldr": "이 논문은 기하학적 기반 모델(GFM) 기반 SLAM 시스템에서 발생하는 스케일 드리프트를 해결하기 위해 'SCALE'이라는 훈련 없는 방법을 제안합니다. SCALE은 허위 루프가 위치 오차는 크게 유발하지만 스케일에는 미미한 영향을 미친다는 비대칭성을 이용하여 루프 후보군에서 스케일 드리프트를 먼저 보정하고, 보정된 스케일에 동의하는 후보만을 사용하여 자세를 정정합니다. 이 방법은 77개 시퀀스 모두를 성공적으로 완료하며 최고 수준의 정확도를 달성했습니다."
+  },
+  {
+   "id": "arxiv:2612.14390",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.14390v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.14390v1",
+   "oa": true,
+   "title": "Loom: Leveraging In-situ Smart Speakers for Scalable Neural Floorplan Inference",
+   "published": "2026-12-09",
+   "authors": [
+    "Sheng Lyu",
+    "Yuemin Yu",
+    "Chenshu Wu"
+   ],
+   "cat": "cs.SD",
+   "topic": "spatial-ai",
+   "added": "2026-12-13",
+   "tldr": "이 논문은 사용자 개입 없이 상용 스마트 스피커를 활용하여 실내 평면도를 추론하는 첫 번째 신경망 시스템인 Loom을 제시했다. 물리 기반 조건부 생성, 동적 음향 관측 활용, 그리고 다중 세션 추론 파이프라인이라는 세 가지 핵심 혁신을 통해 희소한 음향 신호를 기하학적 경계로 변환하는 문제를 해결했으며, 가구 배치된 방에서 0.83의 SSIM 성능을 달성했다."
+  },
   {
    "id": "arxiv:2612.17317",
    "source": "arXiv",
