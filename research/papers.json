@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-25T01:30:05Z",
- "count": 2008,
+ "generated": "2026-12-26T01:30:04Z",
+ "count": 2020,
  "topics": {
+  "world-models": 1016,
+  "spatial-ai": 516,
   "plant-3d-reconstruction": 106,
-  "world-models": 1010,
-  "spatial-ai": 510,
   "construction-bim": 61,
   "agent-based-ecology": 40,
   "plant-digital-twin": 81,
@@ -18,6 +18,249 @@
  ],
  "note": "초록까지만 수록. 원문은 각 논문의 출판사 링크로.",
  "papers": [
+  {
+   "id": "arxiv:2612.41455",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41455v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41455v1",
+   "oa": true,
+   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+   "published": "2026-12-24",
+   "authors": [
+    "Kiymet Akdemir",
+    "Yusuf Dalva",
+    "Pinar Yanardag"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41448",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41448v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41448v1",
+   "oa": true,
+   "title": "Motion World Models for Robot Control",
+   "published": "2026-12-24",
+   "authors": [
+    "Xiang Li",
+    "Yichi Zhang",
+    "Kanchana Ranasinghe",
+    "Ryan Burgert",
+    "Michael S. Ryoo"
+   ],
+   "cat": "cs.RO",
+   "topic": "world-models",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41447",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41447v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41447v1",
+   "oa": true,
+   "title": "Strongly Language-Centric Causal World Models",
+   "published": "2026-12-24",
+   "authors": [
+    "Shengqu Cai",
+    "Jiuhai Chen",
+    "Zhiyang Xu",
+    "Hansheng Chen",
+    "Boyang Deng",
+    "Ceyuan Yang",
+    "Zhengzhong Liu",
+    "Lvmin Zhang",
+    "Maneesh Agrawala",
+    "Leonidas Guibas",
+    "Gordon Wetzstein"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41421",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41421v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41421v1",
+   "oa": true,
+   "title": "Learning to Trade Efficiently with Financial World Models",
+   "published": "2026-12-24",
+   "authors": [
+    "Humzah Merchant",
+    "Bradford Levy",
+    "Randall Balestriero"
+   ],
+   "cat": "cs.LG",
+   "topic": "world-models",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41331",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41331v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41331v1",
+   "oa": true,
+   "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+   "published": "2026-12-24",
+   "authors": [
+    "Yuanshuai Li",
+    "Yuping Yan",
+    "Yunqi Zhao",
+    "Jiaqi Cheng",
+    "Bingxun Guo",
+    "Yaochu Jin"
+   ],
+   "cat": "cs.RO",
+   "topic": "world-models",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41268",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41268v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41268v1",
+   "oa": true,
+   "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+   "published": "2026-12-24",
+   "authors": [
+    "Recep Kerem Çelik",
+    "Can Göloğlu"
+   ],
+   "cat": "cs.LG",
+   "topic": "world-models",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41457",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41457v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41457v1",
+   "oa": true,
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "published": "2026-12-24",
+   "authors": [
+    "Shengqiong Wu",
+    "Michael Ying Yang",
+    "Long Chen",
+    "Angela Dai",
+    "Ranjay Krishna",
+    "Hao Fei"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41456",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41456v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41456v1",
+   "oa": true,
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "published": "2026-12-24",
+   "authors": [
+    "Yiran Guan",
+    "Cheng Wang",
+    "Yuhan Liu",
+    "Pei Fu",
+    "Zhenbo Luo",
+    "Jian Luan",
+    "Dingkang Liang",
+    "Xiang Bai"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41332",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41332v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41332v1",
+   "oa": true,
+   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+   "published": "2026-12-24",
+   "authors": [
+    "Yuchi Wang",
+    "Xinyu Fang",
+    "Rongyao Fang",
+    "Tiancheng Gu",
+    "Weihao Yu",
+    "Xilin Wei",
+    "Yizhou Wang",
+    "Dayiheng Liu",
+    "Hongsheng Li",
+    "Shuai Bai"
+   ],
+   "cat": "cs.CL",
+   "topic": "spatial-ai",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41154",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41154v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41154v1",
+   "oa": true,
+   "title": "GeoMo: Geometry Is Enough for Camera-Motion Recognition",
+   "published": "2026-12-24",
+   "authors": [
+    "Zeteng Lin",
+    "Xihui Wu",
+    "Mengyuan Ding"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41122",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41122v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41122v1",
+   "oa": true,
+   "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+   "published": "2026-12-24",
+   "authors": [
+    "Junxiang Pang",
+    "Lipu Zhou"
+   ],
+   "cat": "cs.RO",
+   "topic": "spatial-ai",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arxiv:2612.41073",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.41073v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.41073v1",
+   "oa": true,
+   "title": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping",
+   "published": "2026-12-24",
+   "authors": [
+    "Lipu Zhou",
+    "Yaoyun Kang",
+    "Shengkai Sun",
+    "Junxiang Pang"
+   ],
+   "cat": "cs.RO",
+   "topic": "spatial-ai",
+   "added": "2026-12-26"
+  },
   {
    "id": "arxiv:2612.38455",
    "source": "arXiv",
